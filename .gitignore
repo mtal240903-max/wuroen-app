@@ -21,17 +21,25 @@ expo-env.d.ts
 # Metro
 .metro-health-check*
 
-# debug
+# debug & logs
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+*.log
+
+# archives & docs locales
+*.zip
+Wuroen_Presentation_Application_Mobile.docx
+package-lock.json
 
 # macOS
 .DS_Store
 *.pem
 
-# local env files
-.env*.local
+# env files
+.env
+.env.*
+!.env.example
 
 # typescript
 *.tsbuildinfo
